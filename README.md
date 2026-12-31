@@ -21,8 +21,8 @@ MovieClips Studio no trabaja aislado; forma parte de una arquitectura conectada 
 
 ```mermaid
 flowchart LR
-    Studio["MovieClips Studio (Desktop)"] -->|"Publica títulos, capítulos y enlaces"| PB["PocketBase (Base de Datos Central)"]
-    Admin["Backend Admin (Panel Web)"] -->|"Aprueba aportes (+1 pt) y configura banners/reglas"| PB
+    Studio["MovieClips Studio (Desktop)"] -->|"Publica títulos, capítulos y enlaces"| ["(Base de Datos Central)"]
+    Admin["Backend (Panel Web)"] -->|"Aprueba aportes (+1 pt) y configura banners/reglas"| PB
     PB -->|"Catálogo, enlaces aprobados y puntos"| App["MovieClips App (Android)"]
     App -->|"Abre Magnet / Embed Iframe"| PureMedia["PureMedia Player (Android)"]
     Studio -.->|"Opcional: Metadata IMDb"| CollectAPI["CollectAPI (IMDb)"]
