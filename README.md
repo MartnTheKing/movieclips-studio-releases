@@ -8,7 +8,7 @@
 
 | Plataforma | Archivo | Tamaño | Estado |
 | :--- | :--- | :--- | :--- |
-| **Windows (x64)** | [`dist/windows/MovieClips-Studio.exe`](dist/windows/MovieClips-Studio.exe) | ~8.0 MB | Listo para ejecutar (portable, sin instalador) |
+| **Windows (x64)** | [https://github.com/MartnTheKing/movieclips-studio-releases/blob/main/movieclips-studio.exe) | ~8.0 MB | Listo para ejecutar (portable, sin instalador) |
 | **Linux (x64)** | `dist/linux/movieclips-studio` | — | Compilable en Linux con `build-linux.sh` |
 
 > **Nota:** En Windows es un ejecutable portable: solo descárgalo y ábrelo con doble clic. Tus credenciales de API se guardan cifradas en el llavero nativo del sistema operativo (*Windows Credential Manager* / *Secret Service* en Linux).
